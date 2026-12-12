@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "vijaygit01/highway-frontend"
+        IMAGE_NAME = "vijay0307/highway-frontend"
         IMAGE_TAG  = "v1.${BUILD_NUMBER}"
     }
 
